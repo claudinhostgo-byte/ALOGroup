@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marketing ALO Group — El trabajo del área, proyecto por proyecto</title>
+<meta name="description" content="Levantamiento completo de iniciativas de la Gerencia de Marketing de ALO Group: portafolio, subtareas, decisiones pendientes y dependencias por país.">
+<link rel="stylesheet" href="styles/app.css">
+</head>
+<body>
+
+<div class="page">
+
+  <header class="masthead">
+    <div class="masthead__top">
+      <div class="masthead__brand">
+        <img class="masthead__logo" src="assets/alo-group-dark-trim.png" alt="ALO Group">
+        <span class="eyebrow">Gerencia de Marketing</span>
+        <span class="masthead__cut">Corte de información: 14/07/2026 · 8 países</span>
+      </div>
+      <div class="masthead__doc">
+        <span>Documento de trabajo</span>
+        <span>Comité ejecutivo</span>
+      </div>
+    </div>
+
+    <h1 class="masthead__title">El trabajo del área, proyecto por proyecto</h1>
+    <p class="masthead__lede">Este sitio reúne el levantamiento completo de iniciativas de Marketing: qué está en curso, qué está detenido, de quién depende cada avance y qué decisiones necesita tomar la gerencia. Cada proyecto se puede abrir para ver todas sus subtareas, riesgos y métricas.</p>
+
+    <div class="statgrid" id="statgrid"></div>
+  </header>
+
+  <section class="section" aria-labelledby="sec-decisiones">
+    <div class="section__rule"></div>
+    <span class="section__kicker">01 · Lo que se necesita de gerencia</span>
+    <h2 class="section__title" id="sec-decisiones">Siete decisiones detienen el avance</h2>
+    <p class="section__lede">Ninguna de estas tareas puede cerrarse desde el área. Cada una espera una priorización, una validación o un dato que debe entregar otra gerencia.</p>
+
+    <div class="decisions" id="decisions"></div>
+  </section>
+
+  <section class="section" aria-labelledby="sec-carga">
+    <div class="section__rule"></div>
+    <span class="section__kicker">02 · Carga real del área</span>
+    <h2 class="section__title" id="sec-carga">Un área que sostiene ocho países</h2>
+
+    <div class="charts">
+      <div>
+        <h3 class="chart__heading">Estado de las tareas levantadas</h3>
+        <div class="bars" id="estado-bars"></div>
+
+        <h3 class="chart__heading chart__heading--spaced">Distribución por prioridad</h3>
+        <div class="bars" id="prio-bars"></div>
+      </div>
+
+      <div>
+        <h3 class="chart__heading">De quién depende el avance</h3>
+        <p class="chart__note">Número de tareas cuyo próximo paso está en manos de otra área o país.</p>
+        <div class="waitlist" id="wait-rows"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="sec-portafolio">
+    <div class="section__rule"></div>
+    <span class="section__kicker">03 · Portafolio</span>
+    <h2 class="section__title" id="sec-portafolio">Doble clic en cada proyecto</h2>
+    <p class="section__lede">Abra cualquier fila para ver el detalle completo: objetivo, áreas de soporte requeridas, riesgo de no ejecutar, KPI, responsable y todas sus subtareas. Clasifique cada proyecto durante la sesión con <strong>Ahora</strong>, <strong>Después</strong> o <strong>No va</strong>; la marca queda guardada en este navegador.</p>
+
+    <div class="toolbar">
+      <div class="field field--grow">
+        <label class="field__label" for="q">Buscar</label>
+        <input class="input" type="search" id="q" placeholder="Proyecto, subtarea, responsable, país…" autocomplete="off">
+      </div>
+      <div class="field">
+        <span class="field__label" id="lbl-prio">Prioridad</span>
+        <div class="btnrow" id="prio-filters" role="group" aria-labelledby="lbl-prio"></div>
+      </div>
+      <div class="field">
+        <span class="field__label" id="lbl-estado">Estado</span>
+        <div class="btnrow" id="estado-filters" role="group" aria-labelledby="lbl-estado"></div>
+      </div>
+      <div class="field">
+        <span class="field__label" id="lbl-vista">Vista</span>
+        <div class="btnrow" role="group" aria-labelledby="lbl-vista">
+          <button type="button" class="chip chip--accent" id="toggle-decision" aria-pressed="false">Solo con decisión pendiente</button>
+          <button type="button" class="chip chip--accent" id="toggle-all" aria-pressed="false">Abrir todo</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="scope">
+      <span class="scope__label">Alcance</span>
+      <div class="scope__items" id="scope" style="display:contents"></div>
+    </div>
+
+    <div class="resultbar">
+      <span class="resultbar__count" id="result-label" role="status"></span>
+      <div class="votekeys" id="vote-keys"></div>
+    </div>
+
+    <div class="portfolio" id="portfolio"></div>
+  </section>
+
+  <section class="section" aria-labelledby="sec-extras">
+    <div class="section__rule"></div>
+    <span class="section__kicker">04 · Frente operativo permanente</span>
+    <h2 class="section__title" id="sec-extras">Iniciativas en marcha fuera del master plan</h2>
+    <p class="section__lede">Trabajo levantado en la planilla de iniciativas que hoy convive con el portafolio y consume capacidad del área.</p>
+    <div class="tiles" id="extras"></div>
+  </section>
+
+  <section class="section" aria-labelledby="sec-hitos">
+    <div class="section__rule"></div>
+    <span class="section__kicker">05 · Ya entregado</span>
+    <h2 class="section__title" id="sec-hitos">Hitos cerrados en el período</h2>
+    <div class="tiles tiles--wide" id="hitos"></div>
+  </section>
+
+  <section class="closing" aria-labelledby="sec-asks">
+    <div class="closing__rule"></div>
+    <h2 class="closing__title" id="sec-asks">Qué pedimos al comité</h2>
+    <div class="asks" id="asks"></div>
+    <img class="closing__logo" src="assets/alo-group-dark-trim.png" alt="ALO Group">
+    <p class="source">Fuente: planilla Iniciativas Marketing — Gerencia (hojas Master plan e Iniciativas Marketing). Criterio de avance: Pendiente 0 % · En curso 50 % · Completado 100 %, promediado sobre las subtareas de cada proyecto. Las fechas de seguimiento anteriores al corte se muestran como «por confirmar».</p>
+  </section>
+
+</div>
+
+<script src="scripts/data.js"></script>
+<script src="scripts/app.js"></script>
+</body>
+</html>

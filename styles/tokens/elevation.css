@@ -1,0 +1,10 @@
+:root{
+  /* Structural, not soft. Shadows are tight and cool; big blurry drops are off-brand. */
+  --shadow-none:none;
+  --shadow-sm:0 1px 0 rgba(18,28,35,.10);
+  --shadow-md:0 2px 4px rgba(18,28,35,.12);
+  --shadow-lg:0 8px 24px rgba(18,28,35,.16);
+  --shadow-inset-line:inset 0 -1px 0 var(--line-hairline);
+  --focus-ring:0 0 0 3px rgba(250,187,5,.55);
+  --focus-ring-dark:0 0 0 3px rgba(250,187,5,.75);
+}

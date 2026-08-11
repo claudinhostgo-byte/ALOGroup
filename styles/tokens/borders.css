@@ -1,0 +1,14 @@
+:root{
+  /* The brand is angular. Radii stay near zero; nothing is a pill except status dots. */
+  --radius-none:0px;
+  --radius-xs:2px;
+  --radius-sm:3px;
+  --radius-md:4px;
+  --radius-round:999px;
+
+  --border-hairline:1px solid var(--line-hairline);
+  --border-default:1px solid var(--line-default);
+  --border-strong:2px solid var(--line-strong);
+  --rule-accent:3px solid var(--alo-amber);
+  --bar-brand:4px;
+}

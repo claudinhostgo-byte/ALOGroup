@@ -1,0 +1,6 @@
+/* ALO Group — webfonts.
+   NOTE: no font binaries were supplied with the brand package. The wordmark is a
+   heavy geometric grotesk; Archivo is the closest Google Fonts match and is used
+   for display. Barlow (+ Barlow Condensed) carries UI and technical data.
+   Replace these imports with self-hosted @font-face rules when the real files arrive. */
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap');

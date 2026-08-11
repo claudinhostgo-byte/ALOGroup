@@ -1,0 +1,65 @@
+:root{
+  /* ——— Core brand ——— */
+  --alo-ink:#121C23;            /* corporate dark, sampled from every logo */
+  --alo-amber:#FABB05;          /* primary accent, ALO Rental yellow */
+  --alo-ember:#DE4A13;          /* gradient terminus of the ALO Group mark */
+  --alo-white:#FFFFFF;
+  --alo-silver:#C4C7C9;         /* secondary mark grey */
+
+  /* ——— Neutral steel scale ——— */
+  --steel-000:#FFFFFF;
+  --steel-050:#F5F6F7;
+  --steel-100:#E9EBEC;
+  --steel-200:#D5D8DA;
+  --steel-300:#B3B8BB;
+  --steel-400:#8B9297;
+  --steel-500:#697177;
+  --steel-600:#4C555C;
+  --steel-700:#333D45;
+  --steel-800:#1E2830;
+  --steel-900:#121C23;
+  --steel-950:#0B1217;
+
+  /* ——— Division colours (one per business unit) ——— */
+  --div-group:#DE4A13;
+  --div-rental:#FABB05;
+  --div-ventas:#1D58A4;
+  --div-training:#33B5E3;
+  --div-parts:#AEC300;
+  --div-logistic:#B3B3B3;
+  --div-lift:#D5211E;
+
+  /* ——— Semantic ——— */
+  --success:#AEC300;
+  --info:#33B5E3;
+  --warning:#FABB05;
+  --danger:#D5211E;
+
+  /* ——— Surfaces ——— */
+  --surface-page:#F5F6F7;
+  --surface-card:#FFFFFF;
+  --surface-sunken:#E9EBEC;
+  --surface-inverse:#121C23;
+  --surface-inverse-raised:#1E2830;
+
+  /* ——— Text ——— */
+  --text-strong:#121C23;
+  --text-body:#333D45;
+  --text-muted:#697177;
+  --text-faint:#8B9297;
+  --text-on-dark:#FFFFFF;
+  --text-on-dark-muted:#B3B8BB;
+  --text-on-accent:#121C23;   /* amber is light: always set ink type on it */
+  --text-link:#DE4A13;
+  --text-link-hover:#B93A0C;
+
+  /* ——— Lines ——— */
+  --line-hairline:#E9EBEC;
+  --line-default:#D5D8DA;
+  --line-strong:#121C23;
+  --line-on-dark:#333D45;
+
+  /* ——— Signature gradient (mark only; never behind body copy) ——— */
+  --grad-alo:linear-gradient(100deg,#FABB05 0%,#F08A0A 45%,#DE4A13 100%);
+  --grad-scrim:linear-gradient(180deg,rgba(18,28,35,0) 0%,rgba(18,28,35,.85) 70%,#121C23 100%);
+}
